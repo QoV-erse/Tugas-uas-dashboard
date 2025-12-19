@@ -1,0 +1,275 @@
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: 500% 500%;
+    background-color: transparent;
+}
+
+#backgroundVideo {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%; 
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -100; 
+}
+
+.kotak-utama {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 350px;
+    padding: 30px;
+    border-radius: 5px;     
+    text-align: center;      
+    box-shadow: 0px 4px 5px rgba(0,0,0,0.1); 
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.tombol {
+    display: block;          
+    width: 100%;             
+    padding: 15px;
+    margin-bottom: 15px;     
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;         
+    transition: 0.3s;        
+}
+
+.warna-kuning { background-color: #ffcc00; }
+.warna-kuning:hover { background-color: #d4ac0d; }
+.warna-biru { background-color: #0c9eff; }
+.warna-biru:hover { background-color: #2980b9; }
+.warna-hijau { background-color: #00ff6a; }
+.warna-hijau:hover { background-color: #27ae60; }
+.footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Halaman catatan*/
+#halamanCatatan {
+    width: 90%; 
+}
+
+.container-catatan {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#catatanUtama {
+    resize: vertical; 
+    height: 300px;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.input-area button {
+    padding: 10px;
+    background-color: #3498db; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    width: 100%; 
+}
+.input-area button:hover {
+    background-color: #2980b9;
+}
+
+.tombol-kembali {
+    background: #e74c3c; 
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.tombol-kembali:hover {
+    background: #c0392b;
+}
+
+/* Halaman Link*/
+#halamanLink {
+    width: 90%;
+}
+.container-link {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#formLink h2 {
+    text-align: left;
+    color: #333;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+#formLink input {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.tombol-form-tambah {
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+.tombol-form-tambah:hover {
+    background-color: #2980b9;
+}
+
+.link-item {
+    background: #ecf0f1;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.link-item a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+    flex-grow: 1;
+}
+
+.link-item .hapus-link {
+    background: #e74c3c; 
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-size: 0.9em;
+}
+.link-item .hapus-link:hover {
+    background: #c0392b;
+}
+
+/* Halaman storage txt*/
+#halamanStorage {
+    width: 90%;
+}
+.container-storage {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.storage-area h2 {
+    color: #333;
+    font-size: 1.2em;
+    margin-top: 15px;
+}
+
+#fileInput {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+.tombol-storage {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 5px;
+    color: white;
+}
+
+.tombol-storage.warna-hijau { background-color: #2ecc71; }
+.tombol-storage.warna-hijau:hover { background-color: #27ae60; }
+.tombol-storage.warna-biru { background-color: #3498db; }
+.tombol-storage.warna-biru:hover { background-color: #2980b9; }
+.tombol-storage.warna-merah { background-color: #e74c3c; }
+.tombol-storage.warna-merah:hover { background-color: #c0392b; }
+
+.keterangan {
+    font-size: 0.85em;
+    color: #888;
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+#musicToggleBtn {
+    position: fixed;
+    top: 20px; 
+    right: 20px; 
+    background-color: #34495e; 
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 18px; 
+    cursor: pointer;
+    z-index: 1000; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.2s;
+}
+
+#musicToggleBtn:hover {
+    background-color: #2c3e50;
+}

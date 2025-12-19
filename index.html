@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyLocal</title>
+    <link rel="stylesheet" href="ProjekCSS.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <audio id="backgroundMusic" loop>
+        <source src="Music.mp3" type="audio/mpeg">
+        </audio>
+
+    <button id="musicToggleBtn" onclick="toggleMusic()">
+        <i class="fas fa-play"></i> 
+    </button>
+    <video autoplay muted loop id="backgroundVideo">
+        <source src="Video.mp4" type="video/mp4">
+        </video>
+    <div class="kotak-utama">
+        <h1>Dashboard Pribadi</h1>
+        <p>Selamat datang di website sederhana ini.</p>
+        <div class="menu-container">
+            <button onclick="bukaCatatan()" class="tombol warna-kuning">
+                Catatan Pribadi
+            </button>
+            <button onclick="bukaLink()" class="tombol warna-biru">
+                Website Favorit
+            </button>
+
+            <button onclick="bukaStorage()" class="tombol warna-hijau">
+                Simpan File (Lokal)
+            </button>
+        </div>
+        <div class="footer">
+            Dibuat dengan penuh kesabaran :)
+        </div>
+    </div>
+    <div id="halamanCatatan" style="display: none;">
+        <div class="container-catatan">
+            <button onclick="kembaliKeMenu()" class="tombol-kembali">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+            <h1>Catatan Pribadi Saya:</h1>
+            <div class="input-area">
+                <textarea id="catatanUtama" placeholder="Tulis semua catatan Anda di sini..."></textarea>
+                <button onclick="simpanSemuaCatatan()">Simpan Catatan</button> 
+            </div>
+            <hr>
+            <p style="text-align: center; color: #777;">Catatan tersimpan otomatis di browser device Anda.</p>
+        </div>
+    </div>
+    <div id="halamanLink" style="display: none;">
+        <div class="container-link">
+            <button onclick="kembaliKeMenu()" class="tombol-kembali">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+            <h1>Website Favorit Saya:</h1>
+            <form id="formLink" onsubmit="tambahLink(event)">
+                <h2>Tambah Link Baru:</h2>
+                <input type="text" id="linkNama" placeholder="Nama Website" required>
+                <input type="url" id="linkURL" placeholder="URL Lengkap" required>
+                <button type="submit" class="tombol-form-tambah">Tambah ke Daftar</button>
+            </form>
+            <hr>
+            <h2>Daftar Shortcut:</h2>
+            <div id="daftarLink">
+                </div>
+        </div>
+    </div>
+    <div id="halamanStorage" style="display: none;">
+        <div class="container-storage">
+            <button onclick="kembaliKeMenu()" class="tombol-kembali">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+            <h1>Penyimpanan Data Lokal</h1>
+            <div class="storage-area">
+                <h2>1. Upload File Teks (.txt):</h2>
+                <input type="file" id="fileInput" accept=".txt">
+                <button onclick="uploadFileLokal()" class="tombol-storage warna-hijau">
+                    Simpan File ke Browser
+                </button>
+                <p class="keterangan">*Hanya menerima file teks (.txt) kecil.</p>
+                <hr>
+                <h2>2. File Tersimpan:</h2>
+                <p id="statusFile" class="keterangan">Belum ada file tersimpan di browser Anda.</p>
+                <button onclick="downloadFileLokal()" class="tombol-storage warna-biru" id="downloadBtn" style="display: none;">
+                    Unduh Kembali File
+                </button>
+                <button onclick="hapusFileLokal()" class="tombol-storage warna-merah" id="hapusBtn" style="display: none;">
+                    Hapus File Tersimpan
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="ProjekJS.js"></script>
+</body>
+</html>
